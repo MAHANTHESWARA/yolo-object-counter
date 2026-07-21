@@ -1,0 +1,15 @@
+timestamp,source,class,count
+2026-07-21T16:02:11.123429,Image 1.png,person,21
+2026-07-21T16:02:11.123429,Image 1.png,dog,2
+2026-07-21T16:02:11.123429,Image 1.png,car,1
+2026-07-21T16:02:11.123429,Image 1.png,bicycle,3
+2026-07-21T16:02:11.123429,Image 1.png,potted plant,3
+2026-07-21T16:02:11.123429,Image 1.png,bus,1
+2026-07-21T16:02:11.123429,Image 1.png,bottle,1
+2026-07-21T16:08:48.261860,MAN_8204.JPG,person,5
+2026-07-21T22:25:07.573599,image_cc2f71e.png,car,7
+2026-07-21T22:25:07.573599,image_cc2f71e.png,bus,1
+2026-07-21T22:25:07.573599,image_cc2f71e.png,person,10
+2026-07-21T22:25:07.573599,image_cc2f71e.png,backpack,1
+2026-07-21T22:25:07.573599,image_cc2f71e.png,bicycle,1
+2026-07-21T22:25:07.573599,image_cc2f71e.png,handbag,1
